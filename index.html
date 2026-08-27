@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f04a35">
+  <title>A Little Surprise For You ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="site">
+    <section id="welcome" class="screen active">
+      <div class="paper">
+        <div class="gingham"></div>
+        <div class="content">
+          <p class="eyebrow">A tiny Raksha Bandhan surprise</p>
+          <h1>I made something<br>for you ❤️</h1>
+          <div class="photo-placeholder">
+            <span>📸</span>
+            <small>Put your sister's favourite photo here</small>
+          </div>
+          <h2>Do you wanna see it?</h2>
+          <div class="buttons">
+            <button id="yesBtn">YES</button>
+            <button id="noBtn">NO</button>
+          </div>
+          <p id="tease" class="tease"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="letter" class="screen">
+      <div class="paper">
+        <div class="content">
+          <span class="sticker">💌</span>
+          <p class="eyebrow">Dear Sister,</p>
+          <h1>Okay, you clicked yes.</h1>
+          <p class="big-message">
+            So here's something I don't say enough:
+            <strong>you mean a lot to me.</strong>
+          </p>
+          <p>
+            We've had our arguments, our stupid moments, our laughs and
+            approximately a million reasons to annoy each other. But through
+            everything, you're still one of the people I can call home.
+          </p>
+          <button class="next" data-next="memories">Keep going →</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="memories" class="screen">
+      <div class="paper">
+        <div class="content wide">
+          <p class="eyebrow">A little memory dump</p>
+          <h1>Us, basically.</h1>
+          <div class="gallery">
+            <div class="polaroid rotate-left"><div class="photo-box">PHOTO 01</div><span>One of my favourites ❤️</span></div>
+            <div class="polaroid rotate-right"><div class="photo-box">PHOTO 02</div><span>Certified chaos.</span></div>
+            <div class="polaroid rotate-left"><div class="photo-box">PHOTO 03</div><span>Wouldn't trade this.</span></div>
+            <div class="polaroid rotate-right"><div class="photo-box">PHOTO 04</div><span>More memories soon.</span></div>
+          </div>
+          <button class="next" data-next="final">One last thing →</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="final" class="screen">
+      <div class="paper final-paper">
+        <div class="content">
+          <div class="heart-burst">❤️ ✨ ❤️</div>
+          <p class="eyebrow">Happy Raksha Bandhan</p>
+          <h1>You're stuck with me.</h1>
+          <p class="big-message">
+            No matter how much we fight or how annoying you become,
+            I'll always have your back.
+          </p>
+          <p class="signature">— Your favourite sibling, obviously.</p>
+          <button id="confettiBtn" class="next">Tap for a little surprise ✨</button>
+          <p class="tiny">Replace this text with your own inside <b>index.html</b>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="confetti" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
